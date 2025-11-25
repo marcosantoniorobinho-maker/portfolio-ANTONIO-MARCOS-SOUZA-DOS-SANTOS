@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antonio Marcos Souza dos Santos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2cm;
+      padding: 0;
+      background: linear-gradient(to bottom, #4169E1, #FFFFFF);
+      height: 100vh;
+    }
+    .nome {
+      font-size: 36px;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 50px;
+      background: linear-gradient(to right, #000000, #FF0000);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: #8166fa1a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .nome img {
+      width: 150px;
+      height: 150px;
+      border-radius: 100%;
+      margin-right: 25px;
+    }
+    .descricao {
+      font-size: 24px;
+      text-align: center;
+      margin-bottom: 50px;
+      color: #2d1b4e;
+    }
+    .video-container {
+      width: 640px;
+      height: 360px;
+      margin: 0 auto;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+    button {
+      background-color: #2d1b4e;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #2d1b4e;
+    }
+  </style>
+</head>
+<body id="corpo">
+  <div class="nome">
+    <img src="file:///C:/Users/admec/OneDrive/Área de Trabalho/meucodigo/foto antoniomarcos.jpg" alt=> Antonio Marcos Souza dos Santos </div>
+  <div class="descricao">Homem de 35 anos de idade casado pai de família atualmente estudante da Estácio, trabalhador dedicado e empenhado em crescimento. Tanto em carreira como espiritual, pois também sou propagador da fé cristã.</div>
+  <div class="video-container">
+    <iframe width="640" height="380" src="https://www.youtube-nocookie.com/embed/XmbuY_y8m-s?si=Xv2z3FrEWeUgODk5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <div style="text-align: center; margin-top: 40px;">
+    <a href="https://www.instagram.com/souantoniomarcos" target="_blank">
+      <i class="fab fa-instagram fa-2x" style="margin-right: 10px;"></i> Instagram
+    </a>
+    <br>
+    <a href="https://www.facebook.com/antonio.marcos.900?mibextid=rS40aB7S9Ucbxw6v" target="_blank">
+      <i class="fab fa-facebook fa-2x" style="margin-right: 10px;"></i> Facebook
+    </a>
+  </div>
+  <footer style="text-align: center; margin-top: 50px;">
+    <a href="file:///C:/Users/aluno/Desktop/antoniomarcos/contatos/Curso_de_Excel_OnLine_-Ementa.pdf" download="Curso_de_Excel_OnLine-_Ementa.pdf">
+      <button>Baixar PDF</button>
+    </a>
+    <button onclick="mudarCor()" style="margin-left: 10px;">Mudar Cor</button>
+    <p>&copy; 2025 Antonio Marcos Souza dos Santos</p>
+    <p>Todos os direitos reservados</p>
+  </footer>
+  <script>
+    var cor = 0;
+    function mudarCor() {
+      var corpo = document.getElementById("corpo");
+      if (cor == 0) {
+        corpo.style.background = "linear-gradient(to bottom, #FFFFFF, #4169E1)";
+        cor = 1;
+      } else {
+        corpo.style.background = "linear-gradient(to bottom, #4169E1, #FFFFFF)";
+        cor = 0;
+      }
+    }
+  </script>
+</body>
+</html>
